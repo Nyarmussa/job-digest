@@ -1,39 +1,4 @@
 {
-  "updated": "2026-12-03 13:59 UTC",
-  "jobs": [
-    {
-      "title": "Global Trade Digital Tools Business Analyst",
-      "company": "RTX",
-      "location": "US",
-      "salary_min": 132400,
-      "salary_max": 251600,
-      "created": "2026-11-17",
-      "url": "https://www.adzuna.com/land/ad/5968865222?se=PFnUqiHv8RGanYXFtxyIQQ&utm_medium=api&utm_source=51fcb035&v=0B5C7779CEFCFB4B4BD1D522D8FCFF77F937B5EB",
-      "source": "Adzuna",
-      "score": 3.8,
-      "size_estimate": "Large (RTX/Raytheon, 180K+ employees)",
-      "ai_posture": "Digital tools modernization focus",
-      "growth_signal": "Defense/aerospace growth, digital transformation",
-      "why": "Remote, good salary, Digital Tools BA aligns with analytics/reporting; large stable company",
-      "caveat": "Requires U.S. Person status; role scope/tech stack unclear",
-      "salary_disclosed": true
-    },
-    {
-      "title": "Data Analyst with Interoperability",
-      "company": "System One",
-      "location": "Nashville, Davidson County",
-      "salary_min": 167071.7,
-      "salary_max": 167071.7,
-      "created": "2026-11-21",
-      "url": "https://www.adzuna.com/details/5973676498?utm_medium=api&utm_source=51fcb035",
-      "source": "Adzuna",
-      "score": 3.2,
-      "size_estimate": "Medium-Large (healthcare tech)",
-      "ai_posture": "Healthcare interoperability standards",
-      "growth_signal": "Healthcare data exchange growth",
-      "why": "Data validation & transformation; salary strong; but HL7/FHIR niche, not finance/exec reporting",
-      "caveat": "Healthcare-specific standards; hybrid model unclear",
-      "salary_disclosed": true
-    }
-  ]
+  "updated": "2026-12-04 19:59 UTC",
+  "jobs": []
 }
